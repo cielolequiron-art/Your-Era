@@ -52,7 +52,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           >
             <div className="w-11 h-11 rounded-full overflow-hidden border border-[#C5A059]/50 shadow-sm bg-[#FAF9F6] p-0.5 flex items-center justify-center shrink-0 group-hover:border-[#C5A059] group-hover:shadow-md transition-all">
               <img
-                src="https://i.imgur.com/ZZ2p2Nw.jpeg"
+                src="https://i.imgur.com/4sRAF0o.png"
                 alt="Your Era Logo"
                 className="w-full h-full object-cover rounded-full"
                 referrerPolicy="no-referrer"

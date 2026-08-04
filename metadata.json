@@ -1,6 +1,6 @@
 {
   "name": "Your Era ",
-  "description": "Redefining home care for older Australians with dignity, independence, warm luxury design, and intelligent AI guidance.",
+  "description": "Helping older Australians remain independent, confident, and connected in the place they love most",
   "requestFramePermissions": [],
   "majorCapabilities": [
     "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"

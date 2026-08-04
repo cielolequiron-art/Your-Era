@@ -4,41 +4,34 @@ import { AnimatedSection } from './AnimatedSection';
 
 export const HowItWorksSection: React.FC = () => {
   const [activeStep, setActiveStep] = useState<number>(0);
-  const [careType, setCareType] = useState<'home' | 'hospital' | 'dementia'>('home');
-  const [familyLocation, setFamilyLocation] = useState<'local' | 'interstate'>('local');
 
   const steps = [
     {
       number: '01',
       title: 'Consultation & Story Listening',
-      subtitle: 'Understanding Mum or Dad’s unique routine & preferences',
+      subtitle: 'Understanding Mum or Dad, Beyond Their Care Needs',
       icon: PhoneCall,
-      summary: 'We sit down with you (in person or over the phone) to hear your family’s story, understand daily habits, favourite teas, mobility needs, and funding status.',
-      customizationNote: careType === 'hospital' 
-        ? '⚡ Fast-tracked 24-48h hospital discharge coordination initiated instantly.' 
-        : careType === 'dementia'
-        ? '🧠 Specialized memory-support RN lead assigned for gentle, reassuring onboarding.'
-        : '🏡 Standard Support at Home assessment mapped to exact government subsidy levels.'
+      summary: 'Every person has their own routines, preferences, and life story. We take the time to get to know what matters most, whether it’s how they like their morning tea, their daily routine, mobility needs, health goals, or the little things that help them feel comfortable and at home.',
+      summarySecondary: 'We’ll meet with you in person or over the phone to understand your family’s circumstances, discuss available funding, and design care that reflects who they are, not just what they need.',
+      customizationNote: '🧠 Where appropriate, a Registered Nurse with experience supporting people living with memory loss or cognitive changes will guide your family’s onboarding, ensuring a gentle, reassuring, and clinically informed transition into care.'
     },
     {
       number: '02',
-      title: 'Bespoke Care Plan Design',
+      title: 'Care That Fits Their Life. Not the Other Way Around',
       subtitle: 'Crafting a schedule tailored to personal rhythms',
       icon: FileText,
-      summary: 'Our Registered Nurse designs a customized care schedule. No rigid cookie-cutter rosters—whether Mum wants support at 7am for breakfast or evening companionship.',
-      customizationNote: familyLocation === 'interstate'
-        ? '🌐 Includes automated live family app sync for interstate adult children.'
-        : '☕ Designed around local Adelaide community outings and preferred routines.'
+      summary: 'Your care manger will work closely with you and your family to create a personalised care plan built around your loved one’s routines, preferences, goals, and changing needs. Whether they enjoy an early start to the day, need support with meals, or would benefit from companionship in the evening, we’ll tailor care to suit their lifestyle.',
+      summarySecondary: 'Every care plan is flexible, regularly reviewed, and designed to evolve as needs change, ensuring the right support at the right time.',
+      customizationNote: '🌐 Family members can stay connected through secure digital updates, helping loved ones, wherever they are. Stay informed and involved in care.'
     },
     {
       number: '03',
-      title: 'Personalized Support Team Matching',
-      subtitle: 'Matching personalities, languages, and shared interests',
+      title: 'Matching the Right People. Not Just the Right Skills',
+      subtitle: 'Built for meaningful, consistent relationships',
       icon: UserCheck,
-      summary: 'We handpick your support workers and nurses based not just on clinical qualifications, but on shared passions, hobbies, and mutual respect.',
-      customizationNote: careType === 'dementia'
-        ? '🤝 Dedicated companion matched with specialized dementia-certified training.'
-        : '✨ Consistent caregiver matching so familiar faces greet your family every visit.'
+      summary: 'Exceptional care starts with the right relationship. We thoughtfully match your support workers and nurses based on clinical needs, personality, cultural background, language, interests, and personal preferences; helping build trust, familiarity, and genuine connection.',
+      summarySecondary: 'Our goal is to provide consistency in your care team, so you can develop meaningful relationships with the people supporting you every day.',
+      customizationNote: '🤝 Where appropriate, we’ll match you with carers who have experience supporting people living with dementia, memory loss, or other specialised care needs, ensuring compassionate, knowledgeable, and person-centred support.'
     },
     {
       number: '04',
@@ -61,87 +54,6 @@ export const HowItWorksSection: React.FC = () => {
             <span className="text-xs font-bold uppercase tracking-[0.25em] text-[#C5A059]">
               Visual Care Journey & Flowchart
             </span>
-          </div>
-          <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-normal text-[#1A1A1A] tracking-tight leading-tight mb-4">
-            How Your Care Journey Works
-          </h2>
-          <p className="text-base sm:text-lg text-[#555] leading-relaxed">
-            See how our process adapts uniquely to your family’s specific needs, situation, and location from day one.
-          </p>
-        </div>
-
-        {/* Interactive Customizer Bar */}
-        <div className="glass-card rounded-3xl p-6 sm:p-8 mb-12 border border-[#E8E4DC] shadow-sm max-w-4xl mx-auto bg-white/80 backdrop-blur-md">
-          <div className="flex items-center justify-between mb-4 pb-4 border-b border-[#F0EFEA]">
-            <div className="flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-[#1A1A1A]">
-              <Sliders className="w-4 h-4 text-[#C5A059]" />
-              <span>Customize Your Family's Journey:</span>
-            </div>
-            <span className="text-xs text-[#8C8275]">Updates flowchart highlights in real time</span>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-            <div className="space-y-2">
-              <label className="text-xs font-semibold text-[#555] block">Care Focus & Situation</label>
-              <div className="grid grid-cols-3 gap-2">
-                <button
-                  onClick={() => setCareType('home')}
-                  className={`py-2 px-3 text-xs font-semibold rounded-xl border transition-all cursor-pointer ${
-                    careType === 'home'
-                      ? 'bg-[#2D2D2D] text-white border-[#2D2D2D] shadow-sm'
-                      : 'bg-[#FAF9F6] text-[#666] border-[#E5E2D9] hover:bg-[#F0ECE1]'
-                  }`}
-                >
-                  Support at Home
-                </button>
-                <button
-                  onClick={() => setCareType('hospital')}
-                  className={`py-2 px-3 text-xs font-semibold rounded-xl border transition-all cursor-pointer ${
-                    careType === 'hospital'
-                      ? 'bg-[#2D2D2D] text-white border-[#2D2D2D] shadow-sm'
-                      : 'bg-[#FAF9F6] text-[#666] border-[#E5E2D9] hover:bg-[#F0ECE1]'
-                  }`}
-                >
-                  Post-Hospital
-                </button>
-                <button
-                  onClick={() => setCareType('dementia')}
-                  className={`py-2 px-3 text-xs font-semibold rounded-xl border transition-all cursor-pointer ${
-                    careType === 'dementia'
-                      ? 'bg-[#2D2D2D] text-white border-[#2D2D2D] shadow-sm'
-                      : 'bg-[#FAF9F6] text-[#666] border-[#E5E2D9] hover:bg-[#F0ECE1]'
-                  }`}
-                >
-                  Memory Care
-                </button>
-              </div>
-            </div>
-
-            <div className="space-y-2">
-              <label className="text-xs font-semibold text-[#555] block">Family Proximity</label>
-              <div className="grid grid-cols-2 gap-2">
-                <button
-                  onClick={() => setFamilyLocation('local')}
-                  className={`py-2 px-3 text-xs font-semibold rounded-xl border transition-all cursor-pointer ${
-                    familyLocation === 'local'
-                      ? 'bg-[#2D2D2D] text-white border-[#2D2D2D] shadow-sm'
-                      : 'bg-[#FAF9F6] text-[#666] border-[#E5E2D9] hover:bg-[#F0ECE1]'
-                  }`}
-                >
-                  Local in Adelaide
-                </button>
-                <button
-                  onClick={() => setFamilyLocation('interstate')}
-                  className={`py-2 px-3 text-xs font-semibold rounded-xl border transition-all cursor-pointer ${
-                    familyLocation === 'interstate'
-                      ? 'bg-[#2D2D2D] text-white border-[#2D2D2D] shadow-sm'
-                      : 'bg-[#FAF9F6] text-[#666] border-[#E5E2D9] hover:bg-[#F0ECE1]'
-                  }`}
-                >
-                  Interstate Children
-                </button>
-              </div>
-            </div>
           </div>
         </div>
 
@@ -179,22 +91,24 @@ export const HowItWorksSection: React.FC = () => {
                     </p>
                   </div>
 
-                  <p className="text-xs sm:text-sm text-[#555] font-light leading-relaxed">
-                    {step.summary}
-                  </p>
+                  <div className="space-y-3">
+                    <p className="text-xs sm:text-sm text-[#555] font-light leading-relaxed">
+                      {step.summary}
+                    </p>
+                    {(step.number === '01' || step.number === '02' || step.number === '03') && (
+                      <p className="text-xs sm:text-sm text-[#555] font-light leading-relaxed">
+                        {(step as any).summarySecondary}
+                      </p>
+                    )}
+                  </div>
                 </div>
 
                 <div className="pt-4 mt-4 border-t border-[#F0EFEA] space-y-2">
                   <div className="bg-[#FAF9F6] p-3 rounded-2xl border border-[#E8E4DC] text-[11px] text-[#333] font-medium">
                     <span className="text-[#C5A059] font-bold block mb-0.5 uppercase tracking-wider text-[9px]">
-                      Customized For You:
+                      Tailored for You
                     </span>
                     {step.customizationNote}
-                  </div>
-
-                  <div className="flex items-center justify-between text-xs font-semibold text-[#2D2D2D] pt-1">
-                    <span>{isActive ? 'Viewing Details' : 'Click to explore'}</span>
-                    <ArrowRight className={`w-3.5 h-3.5 transition-transform ${isActive ? 'translate-x-1 text-[#C5A059]' : 'text-[#8C8275]'}`} />
                   </div>
                 </div>
               </div>
@@ -212,9 +126,16 @@ export const HowItWorksSection: React.FC = () => {
               <h3 className="font-serif text-2xl sm:text-3xl font-normal text-[#1A1A1A]">
                 {steps[activeStep].title}
               </h3>
-              <p className="text-sm sm:text-base text-[#555] font-light leading-relaxed">
-                {steps[activeStep].summary}
-              </p>
+              <div className="space-y-4">
+                <p className="text-sm sm:text-base text-[#555] font-light leading-relaxed">
+                  {steps[activeStep].summary}
+                </p>
+                {(steps[activeStep].number === '01' || steps[activeStep].number === '02' || steps[activeStep].number === '03') && (
+                  <p className="text-sm sm:text-base text-[#555] font-light leading-relaxed">
+                    {(steps[activeStep] as any).summarySecondary}
+                  </p>
+                )}
+              </div>
               <div className="pt-2 flex items-center space-x-2 text-xs font-semibold text-[#C5A059]">
                 <CheckCircle2 className="w-4 h-4 text-[#C5A059]" />
                 <span>{steps[activeStep].customizationNote}</span>

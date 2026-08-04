@@ -8,6 +8,7 @@ import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { WhyYourEraSection } from './components/WhyYourEraSection';
 import { TestimonialsSection } from './components/TestimonialsSection';
+import { HowItWorksSection } from './components/HowItWorksSection';
 import { TeamSection } from './components/TeamSection';
 import { ResourcesSection } from './components/ResourcesSection';
 import { ContactSection } from './components/ContactSection';
@@ -24,6 +25,13 @@ export default function App() {
       setSelectedServiceForConsultation(serviceName);
     }
     const element = document.getElementById('contact');
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
+  const scrollToSection = (id: string) => {
+    const element = document.getElementById(id);
     if (element) {
       element.scrollIntoView({ behavior: 'smooth' });
     }
@@ -47,6 +55,9 @@ export default function App() {
 
         {/* Section 2: Ways We Help / Why Your Era */}
         <WhyYourEraSection />
+
+        {/* Section 3: How It Works */}
+        <HowItWorksSection />
 
         {/* Section 4: About Us & Clinical Leadership */}
         <TeamSection />

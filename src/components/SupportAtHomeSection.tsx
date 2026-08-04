@@ -163,7 +163,7 @@ export const SupportAtHomeSection: React.FC<SupportAtHomeSectionProps> = ({
                 {currentStep === 3 && (
                   <div className="space-y-4 animate-in fade-in duration-200">
                     <label className="block text-sm font-semibold text-[#18181B]">
-                      3. Do you currently have an approved Home Care Package or My Aged Care registration?
+                      3. Do you currently have an approved Support at Home or My Aged Care registration?
                     </label>
                     <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                       {[

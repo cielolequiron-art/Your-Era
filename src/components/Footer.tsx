@@ -20,7 +20,7 @@ export const Footer: React.FC = () => {
             <div className="flex items-center space-x-3">
               <div className="w-10 h-10 rounded-full overflow-hidden border border-[#C5A059]/50 shadow-sm bg-[#FAF9F6] p-0.5 flex items-center justify-center shrink-0">
                 <img
-                  src="https://i.imgur.com/4sRAF0o.png"
+                  src="https://i.imgur.com/ZZ2p2Nw.jpeg"
                   alt="Your Era Logo"
                   className="w-full h-full object-cover rounded-full"
                   referrerPolicy="no-referrer"
@@ -120,7 +120,7 @@ export const Footer: React.FC = () => {
           <span>•</span>
           <span>Aged Care Adelaide</span>
           <span>•</span>
-          <span>Home Care Packages South Australia</span>
+          <span>Support at Home South Australia</span>
           <span>•</span>
           <span>Community Nursing Adelaide</span>
           <span>•</span>

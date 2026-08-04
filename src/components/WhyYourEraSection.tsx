@@ -47,7 +47,7 @@ export const WhyYourEraSection: React.FC = () => {
                 </li>
                 <li className="flex items-start space-x-2">
                   <span className="text-red-500 font-bold shrink-0">✕</span>
-                  <span>Rushed visits focused strictly on ticking off a checklist</span>
+                  <span>Rushed visits, case mangers not laying eyes on clients, regularly cancelled appointments</span>
                 </li>
                 <li className="flex items-start space-x-2">
                   <span className="text-red-500 font-bold shrink-0">✕</span>
@@ -71,7 +71,7 @@ export const WhyYourEraSection: React.FC = () => {
                 </li>
                 <li className="flex items-start space-x-2">
                   <Check className="w-4 h-4 text-[#C5A059] shrink-0 mt-0.5" />
-                  <span>100% transparent budgeting with zero administrative surcharges</span>
+                  <span>100% transparent budgeting</span>
                 </li>
                 <li className="flex items-start space-x-2">
                   <Check className="w-4 h-4 text-[#C5A059] shrink-0 mt-0.5" />
@@ -79,7 +79,7 @@ export const WhyYourEraSection: React.FC = () => {
                 </li>
                 <li className="flex items-start space-x-2">
                   <Check className="w-4 h-4 text-[#C5A059] shrink-0 mt-0.5" />
-                  <span>Direct phone line to your dedicated RN Care Coordinator & live updates</span>
+                  <span>24/7 on call support, technology to make updates and changes at your finger tip</span>
                 </li>
               </ul>
             </div>
@@ -97,10 +97,10 @@ export const WhyYourEraSection: React.FC = () => {
               <ShieldCheck className="w-5 h-5" />
             </div>
             <h4 className="font-serif text-lg font-semibold text-[#1A1A1A]">
-              Registered Provider
+              Approved. Trusted. Clinically Led.
             </h4>
             <p className="text-xs text-[#555] leading-relaxed">
-              Approved Support at Home and Home Care Package provider adhering to the highest Australian healthcare quality standards.
+              As an approved Support at Home provider, we deliver clinically informed, person-centred care that meets Australia’s highest standards for quality, safety, and service excellence
             </p>
           </div>
 
@@ -109,10 +109,10 @@ export const WhyYourEraSection: React.FC = () => {
               <Heart className="w-5 h-5" />
             </div>
             <h4 className="font-serif text-lg font-semibold text-[#1A1A1A]">
-              Clinically Led by RNs
+              Led by Registered Nurses Built Around Better Care.
             </h4>
             <p className="text-xs text-[#555] leading-relaxed">
-              Founded and led by Registered Nurses with hospital, mental health, and emergency background for total peace of mind.
+              With extensive experience across hospitals, emergency departments, and mental health services, our clinical leaders ensure every aspect of your care is safe, evidence-based, and person-centred.
             </p>
           </div>
 
@@ -121,10 +121,10 @@ export const WhyYourEraSection: React.FC = () => {
               <Zap className="w-5 h-5" />
             </div>
             <h4 className="font-serif text-lg font-semibold text-[#1A1A1A]">
-              Rapid Response
+              Responsive Care, Without the Wait
             </h4>
             <p className="text-xs text-[#555] leading-relaxed">
-              Fast-track care setup within 24 to 48 hours for urgent home care transitions and post-hospital discharges.
+              When circumstances change, our experienced team can coordinate clinically informed care within 24–48 hours, supporting hospital discharges and urgent care requirements
             </p>
           </div>
 
@@ -133,10 +133,10 @@ export const WhyYourEraSection: React.FC = () => {
               <MapPin className="w-5 h-5" />
             </div>
             <h4 className="font-serif text-lg font-semibold text-[#1A1A1A]">
-              Local South Australian Team
+              Proudly South Australian
             </h4>
             <p className="text-xs text-[#555] leading-relaxed">
-              Based locally in Adelaide with deep roots in local healthcare, community networks, and regional support.
+              Based in Adelaide, we’re deeply connected to our local communities, healthcare networks, and the people we proudly support across South Australia.
             </p>
           </div>
 
@@ -145,10 +145,10 @@ export const WhyYourEraSection: React.FC = () => {
               <Smartphone className="w-5 h-5" />
             </div>
             <h4 className="font-serif text-lg font-semibold text-[#1A1A1A]">
-              Technology & AI Enabled
+              Technology That Enhances Care.
             </h4>
             <p className="text-xs text-[#555] leading-relaxed">
-              Quiet technology that keeps families informed and answers funding questions effortlessly without replacing human warmth.
+              Smart technology and AI help keep families informed, simplify funding questions, and improve communication. While every decision and every interaction remains human
             </p>
           </div>
 

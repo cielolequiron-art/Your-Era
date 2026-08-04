@@ -5,13 +5,11 @@ import { IMAGES } from '../data/images';
 
 interface HeroProps {
   onOpenConsultation: () => void;
-  onOpenEligibility: () => void;
   onOpenAiAssistant: () => void;
 }
 
 export const Hero: React.FC<HeroProps> = ({
   onOpenConsultation,
-  onOpenEligibility,
   onOpenAiAssistant,
 }) => {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -36,7 +34,7 @@ export const Hero: React.FC<HeroProps> = ({
             <div className="inline-flex items-center space-x-2 glass-pill px-4 py-1.5 rounded-full mb-6 w-fit shadow-sm">
               <span className="w-2 h-2 rounded-full bg-[#C5A059] animate-pulse"></span>
               <span className="text-xs font-bold uppercase tracking-[0.25em] text-[#C5A059]">
-                Registered Support at Home Partner • Clinically Led
+                Registered Support at Home Partner
               </span>
             </div>
 
@@ -78,14 +76,6 @@ export const Hero: React.FC<HeroProps> = ({
                 id="hero-funding-btn"
               >
                 Book a Complimentary Home Visit
-              </button>
-
-              <button
-                onClick={onOpenEligibility}
-                className="inline-flex items-center justify-center text-sm font-semibold text-[#6B6255] hover:text-[#1A1A1A] px-4 py-3.5 transition-all cursor-pointer text-center"
-                id="hero-speak-nurse-btn"
-              >
-                Speak With A Nurse
               </button>
             </div>
 
@@ -174,7 +164,7 @@ export const Hero: React.FC<HeroProps> = ({
             <ShieldCheck className="w-5 h-5 text-[#C5A059] shrink-0 mt-0.5" />
             <div>
               <h5 className="text-xs font-bold text-[#18181B]">Registered Partner</h5>
-              <p className="text-xs text-[#6B6255]">Approved Support at Home & Home Care Package partner</p>
+              <p className="text-xs text-[#6B6255]">Approved Support at Home partner</p>
             </div>
           </div>
 
@@ -198,7 +188,7 @@ export const Hero: React.FC<HeroProps> = ({
             <Sparkles className="w-5 h-5 text-[#C5A059] shrink-0 mt-0.5" />
             <div>
               <h5 className="text-xs font-bold text-[#18181B]">Zero Hidden Fees</h5>
-              <p className="text-xs text-[#6B6255]">No administrative surcharges, no exit fees, complete transparency</p>
+              <p className="text-xs text-[#6B6255]">No exit fees, complete transparency</p>
             </div>
           </div>
         </div>

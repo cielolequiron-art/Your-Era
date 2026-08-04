@@ -42,7 +42,7 @@ const ARTICLES: Article[] = [
     category: 'Aged Care Finance',
     summary: 'Understanding government contributions, co-contributions, and how to transfer your existing package to Your Era in minutes.',
     readTime: '7 min read',
-    fullContent: 'Switching your Home Care Package or Support at Home funding to Your Era is 100% free and seamless. You retain your entire funding level and accrued balance. We handle all paperwork with My Aged Care so your family experiences zero disruption to care.'
+    fullContent: 'Switching your Support at Home funding to Your Era is 100% free and seamless. You retain your entire funding level and accrued balance. We handle all paperwork with My Aged Care so your family experiences zero disruption to care.'
   },
   {
     id: 'choosing-the-right-provider',

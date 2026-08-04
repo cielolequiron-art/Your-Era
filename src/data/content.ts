@@ -332,7 +332,7 @@ export const FAQS = [
     a: 'We know how stressful it is to worry about an aging parent living alone. Your Era is clinically led by Registered Nurses who supervise all care, maintain consistent support team members, and provide transparent digital updates so you always know Mum or Dad is safe, happy, and well cared for.'
   },
   {
-    q: 'Can we switch to Your Era if Mum or Dad already has a Home Care Package or Support at Home funding?',
+    q: 'Can we switch to Your Era if Mum or Dad already has Support at Home funding?',
     a: 'Yes! Switching is simple, seamless, and completely free. Your parent will not lose any funding level or accrued balance. Our Care Coordination team manages all paperwork and provider transfers on your behalf without any disruption to care.'
   },
   {

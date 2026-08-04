@@ -8,7 +8,6 @@ import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { WhyYourEraSection } from './components/WhyYourEraSection';
 import { TestimonialsSection } from './components/TestimonialsSection';
-import { HowItWorksSection } from './components/HowItWorksSection';
 import { TeamSection } from './components/TeamSection';
 import { ResourcesSection } from './components/ResourcesSection';
 import { ContactSection } from './components/ContactSection';
@@ -30,13 +29,6 @@ export default function App() {
     }
   };
 
-  const scrollToSection = (id: string) => {
-    const element = document.getElementById(id);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
-
   return (
     <div className="min-h-screen bg-[#FAF9F6] text-[#18181B] font-sans antialiased selection:bg-[#F4EFEA] selection:text-[#B8860B]">
       
@@ -50,15 +42,11 @@ export default function App() {
         {/* Section 1: Hero */}
         <Hero
           onOpenConsultation={() => scrollToContact()}
-          onOpenEligibility={() => scrollToSection('how-it-works')}
           onOpenAiAssistant={() => setIsAiAssistantOpen(true)}
         />
 
         {/* Section 2: Ways We Help / Why Your Era */}
         <WhyYourEraSection />
-
-        {/* Section 3: How It Works */}
-        <HowItWorksSection />
 
         {/* Section 4: About Us & Clinical Leadership */}
         <TeamSection />

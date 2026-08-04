@@ -8,12 +8,11 @@ export const HowItWorksSection: React.FC = () => {
   const steps = [
     {
       number: '01',
-      title: 'Consultation & Story Listening',
-      subtitle: 'Understanding Mum or Dad, Beyond Their Care Needs',
+      title: 'Begin Your Care Journey with Confidence',
+      subtitle: 'Our friendly team is here to answer your questions, explain your options, and help you take the next step.',
       icon: PhoneCall,
-      summary: 'Every person has their own routines, preferences, and life story. We take the time to get to know what matters most, whether it’s how they like their morning tea, their daily routine, mobility needs, health goals, or the little things that help them feel comfortable and at home.',
-      summarySecondary: 'We’ll meet with you in person or over the phone to understand your family’s circumstances, discuss available funding, and design care that reflects who they are, not just what they need.',
-      customizationNote: '🧠 Where appropriate, a Registered Nurse with experience supporting people living with memory loss or cognitive changes will guide your family’s onboarding, ensuring a gentle, reassuring, and clinically informed transition into care.'
+      summary: 'Click below to get in touch or request a callback at a time that’s convenient for you',
+      customizationNote: '🤝 Our Care Coordination team is ready to guide you through every step of the process with warmth and expertise.'
     },
     {
       number: '02',
@@ -35,11 +34,12 @@ export const HowItWorksSection: React.FC = () => {
     },
     {
       number: '04',
-      title: 'Thriving with Complete Peace of Mind',
-      subtitle: 'Ongoing RN oversight & transparent live updates',
+      title: 'Live Life with Complete Peace of Mind',
+      subtitle: 'Ongoing Clinical Oversight. Transparent Family Updates.',
       icon: HeartHandshake,
-      summary: 'Care begins seamlessly. Quiet technology updates family members in real-time, while our RNs provide proactive health monitoring and zero bureaucracy.',
-      customizationNote: '📊 Proactive health trend analytics alert our nurses before minor issues escalate.'
+      summary: 'Your care doesn’t stop once services begin. Our Registered Nurses provide ongoing clinical oversight, regularly reviewing your health, wellbeing, and changing needs to ensure your care continues to evolve with you.',
+      summarySecondary: 'At the same time, secure technology keeps your family informed with real time updates, giving everyone confidence, connection, and reassurance. Without replacing the personal relationships that matter most.',
+      customizationNote: '📊 Our clinical systems help identify changes and emerging health trends early, enabling our Registered Nurses to intervene proactively, coordinate with your healthcare team, and help prevent small concerns from becoming bigger ones.'
     }
   ];
 
@@ -95,7 +95,7 @@ export const HowItWorksSection: React.FC = () => {
                     <p className="text-xs sm:text-sm text-[#555] font-light leading-relaxed">
                       {step.summary}
                     </p>
-                    {(step.number === '01' || step.number === '02' || step.number === '03') && (
+                    {(step.number === '02' || step.number === '03' || step.number === '04') && (
                       <p className="text-xs sm:text-sm text-[#555] font-light leading-relaxed">
                         {(step as any).summarySecondary}
                       </p>
@@ -130,7 +130,7 @@ export const HowItWorksSection: React.FC = () => {
                 <p className="text-sm sm:text-base text-[#555] font-light leading-relaxed">
                   {steps[activeStep].summary}
                 </p>
-                {(steps[activeStep].number === '01' || steps[activeStep].number === '02' || steps[activeStep].number === '03') && (
+                {(steps[activeStep].number === '02' || steps[activeStep].number === '03' || steps[activeStep].number === '04') && (
                   <p className="text-sm sm:text-base text-[#555] font-light leading-relaxed">
                     {(steps[activeStep] as any).summarySecondary}
                   </p>

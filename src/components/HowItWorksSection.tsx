@@ -11,7 +11,7 @@ export const HowItWorksSection: React.FC = () => {
       title: 'Begin Your Care Journey with Confidence',
       subtitle: 'Our friendly team is here to answer your questions, explain your options, and help you take the next step.',
       icon: PhoneCall,
-      summary: 'Click below to get in touch or request a callback at a time that’s convenient for you',
+      summary: 'Our friendly team is here to answer your questions, explain your options, and help you take the next step.',
       customizationNote: '🤝 Our Care Coordination team is ready to guide you through every step of the process with warmth and expertise.'
     },
     {
@@ -121,7 +121,7 @@ export const HowItWorksSection: React.FC = () => {
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
             <div className="space-y-2 max-w-2xl">
               <span className="text-[10px] font-bold uppercase tracking-widest text-[#C5A059] bg-[#F5F2ED] px-3 py-1 rounded-full border border-[#E5E2D9]">
-                Step {steps[activeStep].number} Spotlight
+                Spotlight
               </span>
               <h3 className="font-serif text-2xl sm:text-3xl font-normal text-[#1A1A1A]">
                 {steps[activeStep].title}

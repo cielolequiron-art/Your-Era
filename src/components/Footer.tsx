@@ -101,9 +101,9 @@ export const Footer: React.FC = () => {
               Get in Touch
             </h4>
             <div className="space-y-2 text-xs text-[#A1A1AA]">
-              <a href="tel:1300968737" className="flex items-center space-x-2 text-white hover:text-[#C5A059] font-bold text-sm transition-colors">
+              <a href="tel:+61421906041" className="flex items-center space-x-2 text-white hover:text-[#C5A059] font-bold text-sm transition-colors">
                 <Phone className="w-4 h-4 text-[#C5A059]" />
-                <span>1300 968 737</span>
+                <span>+61 421 906 041</span>
               </a>
               <div className="flex items-center space-x-2">
                 <MapPin className="w-4 h-4 text-[#C5A059]" />

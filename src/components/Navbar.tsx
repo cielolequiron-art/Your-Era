@@ -110,12 +110,12 @@ export const Navbar: React.FC<NavbarProps> = ({
           {/* Right Action CTA Buttons */}
           <div className="hidden lg:flex items-center space-x-4" id="nav-actions">
             <a
-              href="tel:1300968737"
+              href="tel:+61421906041"
               className="flex items-center space-x-2 text-xs font-semibold text-[#1A1A1A] bg-[#F5F2ED] hover:bg-[#EAE7DF] px-3.5 py-2.5 rounded-full transition-colors border border-[#E5E2D9]"
               id="phone-cta-link"
             >
               <Phone className="w-3.5 h-3.5 text-[#C5A059]" />
-              <span>1300 968 737</span>
+              <span>+61 421 906 041</span>
             </a>
             <button
               onClick={onOpenConsultation}
@@ -182,12 +182,12 @@ export const Navbar: React.FC<NavbarProps> = ({
 
             <div className="pt-4 border-t border-[#E0D9CC] flex flex-col space-y-3">
               <a
-                href="tel:1300968737"
+                href="tel:+61421906041"
                 className="flex items-center justify-center space-x-2 py-3 rounded-full bg-[#F5F2EC] text-[#18181B] font-semibold text-sm border border-[#E0D9CC]"
                 id="mobile-phone-link"
               >
                 <Phone className="w-4 h-4 text-[#B8860B]" />
-                <span>Call 1300 968 737</span>
+                <span>Call +61 421 906 041</span>
               </a>
               <button
                 onClick={() => {

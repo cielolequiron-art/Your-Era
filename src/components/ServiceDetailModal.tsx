@@ -120,7 +120,7 @@ export const ServiceDetailModal: React.FC<ServiceDetailModalProps> = ({
         <div className="px-6 py-4 border-t border-[#E8E4DB] bg-[#FAF9F6] flex flex-col sm:flex-row items-center justify-between gap-4 shrink-0">
           <div className="flex items-center space-x-2 text-xs text-[#555]">
             <Phone className="w-4 h-4 text-[#C5A059]" />
-            <span>Need advice? Speak with an RN on <strong>1300 968 737</strong></span>
+            <span>Need advice? Speak with an RN on <strong>+61 421 906 041</strong></span>
           </div>
           <button
             onClick={() => {

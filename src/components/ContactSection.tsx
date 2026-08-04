@@ -88,7 +88,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ initialService }
             {/* Direct Contact Cards */}
             <div className="space-y-4 pt-2">
               <a
-                href="tel:1300968737"
+                href="tel:+61421906041"
                 className="flex items-center space-x-4 p-4.5 rounded-2xl glass-card glass-card-hover group border border-white/80"
                 id="contact-phone-card"
               >
@@ -97,7 +97,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ initialService }
                 </div>
                 <div>
                   <span className="text-[10px] uppercase tracking-widest text-[#8C8275] font-bold">Direct Phone Line</span>
-                  <div className="text-lg font-bold text-[#1A1A1A]">1300 968 737</div>
+                  <div className="text-lg font-bold text-[#1A1A1A]">+61 421 906 041</div>
                   <span className="text-xs text-[#555]">Mon–Fri 8:30am–5:30pm (24/7 RN On-Call)</span>
                 </div>
               </a>

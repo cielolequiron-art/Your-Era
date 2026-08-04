@@ -88,7 +88,7 @@ export const AiAdvisorWidget: React.FC<AiAdvisorWidgetProps> = ({
       const errorMessage: ChatMessage = {
         id: (Date.now() + 1).toString(),
         sender: 'ai',
-        text: "I am having trouble connecting right now. Please call Your Era directly on 1300 968 737 or book a consultation with our clinical team.",
+        text: "I am having trouble connecting right now. Please call Your Era directly on +61 421 906 041 or book a consultation with our clinical team.",
         timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
       };
       setMessages((prev) => [...prev, errorMessage]);
@@ -225,7 +225,7 @@ export const AiAdvisorWidget: React.FC<AiAdvisorWidgetProps> = ({
           </form>
 
           <div className="flex items-center justify-between text-[11px] text-[#8C8275] pt-1">
-            <span>Speak directly with an RN: <strong>1300 968 737</strong></span>
+            <span>Speak directly with an RN: <strong>+61 421 906 041</strong></span>
             <button
               onClick={() => {
                 onClose();

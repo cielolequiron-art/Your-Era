@@ -17,7 +17,7 @@ const ARTICLES: Article[] = [
     title: 'Support at Home Explained',
     category: 'Funding & Government',
     summary: 'A clear, jargon-free breakdown of the new Support at Home program, tier classifications, and government subsidies for older Australians.',
-    readTime: '5 min read',
+    readTime: '1 min read',
     fullContent: 'The Australian Government’s Support at Home program brings home care, restorative care, and assistive equipment into one streamlined funding model. Families no longer need to navigate complicated tier jumps. Your dedicated Registered Nurse at Your Era helps you assess your care level, manage your package budget with zero hidden markups, and connect with allied health professionals instantly.'
   },
   {
@@ -25,7 +25,7 @@ const ARTICLES: Article[] = [
     title: 'Helping Mum Stay Independent',
     category: 'Family Wellbeing',
     summary: 'Practical guidance for adult children supporting aging parents to remain safely in their own home while preserving dignity and choice.',
-    readTime: '6 min read',
+    readTime: '1 min read',
     fullContent: 'Maintaining independence at home is deeply tied to confidence and social connection. Small adjustments—such as consistent support team members, gentle mobility encouragement, and easy-to-use communication technology—make a profound difference. Our companion care is designed to relieve isolation while honoring your parent’s daily routine.'
   },
   {
@@ -33,7 +33,7 @@ const ARTICLES: Article[] = [
     title: 'Hospital Discharge Guide',
     category: 'Clinical Recovery',
     summary: 'Essential steps to ensure a smooth, safe transition from hospital back home with 24-hour nursing and rehabilitation support.',
-    readTime: '4 min read',
+    readTime: '1 min read',
     fullContent: 'Transitioning home after a hospital stay can be daunting for both parents and adult children. Our post-hospital recovery roadmap includes 24-hour Registered Nurse assessments, medication safety checks, home safety equipment coordination, and structured rehabilitation support to prevent readmission.'
   },
   {
@@ -41,7 +41,7 @@ const ARTICLES: Article[] = [
     title: 'Funding Guide',
     category: 'Aged Care Finance',
     summary: 'Understanding government contributions, co-contributions, and how to transfer your existing package to Your Era in minutes.',
-    readTime: '7 min read',
+    readTime: '1 min read',
     fullContent: 'Switching your Support at Home funding to Your Era is 100% free and seamless. You retain your entire funding level and accrued balance. We handle all paperwork with My Aged Care so your family experiences zero disruption to care.'
   },
   {
@@ -49,7 +49,7 @@ const ARTICLES: Article[] = [
     title: 'Choosing The Right Provider',
     category: 'Family Advice',
     summary: 'What questions to ask aged care providers regarding administrative fees, staff consistency, and clinical governance.',
-    readTime: '5 min read',
+    readTime: '1 min read',
     fullContent: 'Not all aged care providers are created equal. When evaluating providers, always check for hidden management surcharges, whether support staff are consistent friendly faces or rotating strangers, and if Registered Nurses oversee the care plan. Your Era proudly offers zero exit fees and complete budget transparency.'
   }
 ];
@@ -149,7 +149,7 @@ export const ResourcesSection: React.FC = () => {
                     onClick={() => setActiveArticle(null)}
                     className="px-6 py-2.5 rounded-full bg-[#1A1A1A] hover:bg-[#2D2D2D] text-white text-xs font-semibold transition-colors"
                   >
-                    Talk With a Care Advisor
+                    Schedule of Fees
                   </a>
                 </div>
               </div>
